@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/workspace/direct_3"]
+    },
+    "postgres-analytics": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://user:pass@localhost:5432/ads"]
+    }
+  },
+  "notes": {
+    "yandex-api-proxy": "Disabled: keyword_system/mcp_yandex_proxy.py is intentionally not wired into production flow."
+  }
+}
